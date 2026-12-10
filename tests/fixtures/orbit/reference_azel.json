@@ -1,0 +1,149 @@
+{
+  "_comment": "Generated once with Skyfield 1.55: EarthSatellite.from_omm on records of starlink_sample.json, observer wgs84.latlon(25.997, -97.156, elevation_m=0), (sat - site).at(t).altaz() without refraction. Reference satellites chosen with 10 < el < 80 deg at all instants.",
+  "site": {
+    "lat": 25.997,
+    "lon": -97.156,
+    "elevation_m": 0
+  },
+  "passes_window": {
+    "from_unix": 1796860800,
+    "horizon_s": 3600
+  },
+  "entries": [
+    {
+      "norad_id": 58494,
+      "name": "STARLINK-30981",
+      "utc": "2026-12-10T00:00:00Z",
+      "unix": 1796860800,
+      "az": 241.4564,
+      "el": 23.9613,
+      "range_km": 1029.838
+    },
+    {
+      "norad_id": 58494,
+      "name": "STARLINK-30981",
+      "utc": "2026-12-10T00:02:00Z",
+      "unix": 1796860920,
+      "az": 298.9569,
+      "el": 72.5415,
+      "range_km": 505.333
+    },
+    {
+      "norad_id": 58494,
+      "name": "STARLINK-30981",
+      "utc": "2026-12-10T00:04:00Z",
+      "unix": 1796861040,
+      "az": 43.9016,
+      "el": 28.0064,
+      "range_km": 927.108
+    },
+    {
+      "norad_id": 58004,
+      "name": "STARLINK-30539",
+      "utc": "2026-12-10T00:00:00Z",
+      "unix": 1796860800,
+      "az": 228.2601,
+      "el": 18.199,
+      "range_km": 1226.65
+    },
+    {
+      "norad_id": 58004,
+      "name": "STARLINK-30539",
+      "utc": "2026-12-10T00:02:00Z",
+      "unix": 1796860920,
+      "az": 218.9244,
+      "el": 57.4493,
+      "range_km": 565.571
+    },
+    {
+      "norad_id": 58004,
+      "name": "STARLINK-30539",
+      "utc": "2026-12-10T00:04:00Z",
+      "unix": 1796861040,
+      "az": 58.626,
+      "el": 38.4644,
+      "range_km": 739.014
+    },
+    {
+      "norad_id": 56920,
+      "name": "STARLINK-5960",
+      "utc": "2026-12-10T00:00:00Z",
+      "unix": 1796860800,
+      "az": 199.5148,
+      "el": 34.43,
+      "range_km": 798.085
+    },
+    {
+      "norad_id": 56920,
+      "name": "STARLINK-5960",
+      "utc": "2026-12-10T00:02:00Z",
+      "unix": 1796860920,
+      "az": 97.6849,
+      "el": 46.0688,
+      "range_km": 650.873
+    },
+    {
+      "norad_id": 56920,
+      "name": "STARLINK-5960",
+      "utc": "2026-12-10T00:04:00Z",
+      "unix": 1796861040,
+      "az": 65.9755,
+      "el": 17.1414,
+      "range_km": 1273.932
+    },
+    {
+      "norad_id": 65937,
+      "name": "STARLINK-35473",
+      "utc": "2026-12-10T00:00:00Z",
+      "unix": 1796860800,
+      "az": 204.4938,
+      "el": 51.6357,
+      "range_km": 577.893
+    },
+    {
+      "norad_id": 65937,
+      "name": "STARLINK-35473",
+      "utc": "2026-12-10T00:02:00Z",
+      "unix": 1796860920,
+      "az": 48.0945,
+      "el": 39.2523,
+      "range_km": 698.138
+    },
+    {
+      "norad_id": 65937,
+      "name": "STARLINK-35473",
+      "utc": "2026-12-10T00:04:00Z",
+      "unix": 1796861040,
+      "az": 42.5464,
+      "el": 12.687,
+      "range_km": 1443.923
+    },
+    {
+      "norad_id": 69969,
+      "name": "STARLINK-37921",
+      "utc": "2026-12-10T00:00:00Z",
+      "unix": 1796860800,
+      "az": 264.5971,
+      "el": 50.7142,
+      "range_km": 584.633
+    },
+    {
+      "norad_id": 69969,
+      "name": "STARLINK-37921",
+      "utc": "2026-12-10T00:02:00Z",
+      "unix": 1796860920,
+      "az": 18.1713,
+      "el": 32.935,
+      "range_km": 792.157
+    },
+    {
+      "norad_id": 69969,
+      "name": "STARLINK-37921",
+      "utc": "2026-12-10T00:04:00Z",
+      "unix": 1796861040,
+      "az": 31.4974,
+      "el": 11.1419,
+      "range_km": 1532.919
+    }
+  ]
+}
