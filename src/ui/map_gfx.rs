@@ -284,7 +284,13 @@ impl MapGfx {
         disc(&mut pm, x, y, 10.0 * u, th.alert, 40);
         disc(&mut pm, x, y, 4.0 * u, th.alert, 255);
 
-        for (px, f) in pm.data_mut().chunks_exact_mut(4).zip(&self.post) {
+        for (px, f) in pm
+            .data_mut()
+            .as_chunks_mut::<4>()
+            .0
+            .iter_mut()
+            .zip(&self.post)
+        {
             px[0] = (px[0] as f32 * f) as u8;
             px[1] = (px[1] as f32 * f) as u8;
             px[2] = (px[2] as f32 * f) as u8;
@@ -391,7 +397,7 @@ mod tests {
         let s = demo::state(SITE, demo::EPOCH);
         let mut g = MapGfx::new();
         let pm = g.render(&s, 113, 46, CELL);
-        let px: Vec<&[u8]> = pm.data().chunks_exact(4).collect();
+        let px: Vec<&[u8; 4]> = pm.data().as_chunks::<4>().0.iter().collect();
         let bright = px
             .iter()
             .filter(|p| p[0] as u32 + p[1] as u32 + p[2] as u32 > 3 + 13 + 6 + 30)
